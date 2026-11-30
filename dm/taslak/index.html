@@ -253,7 +253,7 @@ pre .hl{color:#c9a8ff}
     <div class="prompt-side reveal">
      <span class="label">Kopyala yapıştır</span>
      <h2>Kurulumu <em>Claude yapsın.</em></h2>
-     <p>Animasyonu Claude kodla çiziyor ve MP4'e çeviriyor. Bunun için iki araç gerekiyor: video için FFmpeg, animasyon için HyperFrames. Bu prompt ikisini resmi kaynaklarından kuruyor, çalışma klasörünü hazırlıyor ve her adımda onayını bekliyor.</p>
+     <p>Animasyonu Claude kodla çiziyor ve MP4'e çeviriyor. Bunun için iki araç gerekiyor: video için FFmpeg, animasyon için HyperFrames. Bu prompt ikisini resmi kaynaklarından kuruyor ve her adımda onayını bekliyor. Bir kere yapman yeterli.</p>
      <div class="note"><strong>Claude Code gerekiyor (ücretli planda).</strong> Bilgisayarında dosya okuyup komut çalıştırabildiği için animasyonu o yapıyor. claude.ai'deki normal sohbette video çıkmaz.</div>
     </div>
     <div class="term reveal">
@@ -261,7 +261,6 @@ pre .hl{color:#c9a8ff}
 <pre id="promptText">Bilgisayarımda Claude Code ile çizimlerimden animasyon videosu yapmak istiyorum. Şunları resmi kaynaklarından kur ve her birinin çalıştığını test et:
 1. <span class="hl">FFmpeg</span>: Mac'te brew install ffmpeg, Windows'ta winget install --id Gyan.FFmpeg -e
 2. <span class="hl">HyperFrames</span> skill'i (github.com/heygen-com/hyperframes): npx skills add heygen-com/hyperframes
-Sonra bu klasörde <span class="hl">cizimler/</span> ve <span class="hl">cikti/</span> klasörlerini oluştur.
 Kurallar: İşletim sistemimi kendin anla, kurulu olanları atla. <span class="hl">Her adımdan önce</span> çalıştıracağın komutu bir cümleyle söyle, <span class="hl">onayımı bekle</span>. Node.js eksikse kurmadan önce sor. Bir şey kurulamazsa zorlama: atla, nedenini söyle. Bunların dışında hiçbir şey kurma. Bitince neyin kurulduğunu ve sürümlerini listele.</pre>
      <div class="term-foot">
       <button class="copy" type="button" data-copy="prompt"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Prompt'un tamamını kopyala</span></button>
@@ -306,23 +305,24 @@ Kurallar: İşletim sistemimi kendin anla, kurulu olanları atla. <span class="h
      <div class="tool-top"><span class="num">03</span><span class="kind">FOTOĞRAF</span></div>
      <h3>Fotoğrafla</h3>
      <div class="what">Tepeden, gölgesiz, sırayla</div>
-     <p>Kağıda çizdiysen her sahneyi tepeden, ışığı bol bir yerde çek. iPad'de çizdiysen PNG olarak dışa aktar. Dosyaları sırayla adlandırıp <strong>cizimler/</strong> klasörüne koy. Claude sırayı dosya adından anlıyor.</p>
+     <p>Kağıda çizdiysen her sahneyi tepeden, ışığı bol bir yerde çek. iPad'de çizdiysen PNG olarak dışa aktar. Sonra fotoğrafları <strong>sırayla Claude Code'a sürükle bırak</strong> ya da yapıştır. Klasör, dosya adı derdi yok; hangi sırayla atarsan sahne sırası o oluyor.</p>
      <div class="cmds">
-      <div class="cmd"><small>DOSYA ADLARI</small><code>cizimler/sahne-01.jpg
-cizimler/sahne-02.jpg
-cizimler/sahne-03.jpg</code></div>
+      <div class="cmd"><small>NASIL ATILIR</small><code>Fotoğrafı Claude Code penceresine sürükle
+ya da kopyala → Claude Code'a yapıştır
+Sahne 1, sonra Sahne 2, sonra Sahne 3…</code></div>
      </div>
-     <div class="tool-foot"><code>cizimler/</code></div>
+     <div class="tool-foot"><code>sürükle bırak</code></div>
     </article>
     <article class="tool reveal">
      <div class="tool-top"><span class="num">04</span><span class="kind skill">HAZIR PROMPT</span></div>
      <h3>Prompt</h3>
-     <div class="what">Videodaki cümlenin tam hali</div>
-     <p>Videoda "Bu sahne çizimlerini benim için bir animasyona çevir" yazdım. Aşağıdaki, aynı isteğin daha net hali. Tarzı bir cümleyle anlat: renkler, harita mı, kart mı, geçişler nasıl. Claude önce planı gösteriyor, sen onaylayınca çiziyor.</p>
+     <div class="what">Kısa ve net, o kadar</div>
+     <p>Çizimleri attıktan sonra bunu yapıştırman yeterli. İstersen sonuna tarzı anlatan bir cümle ekle: renkler, harita mı, kart mı, geçişler nasıl. Claude önce planı gösteriyor, sen onaylayınca çiziyor.</p>
      <div class="cmds">
-      <div class="cmd"><small>CLAUDE CODE'A YAPIŞTIR · [SÜRE] VE [TARZ] YERİNE KENDİNKİNİ YAZ</small><code>cizimler/ klasöründeki sahne çizimlerini sırayla tek bir animasyona çevir. Kırmızı notlar hareketleri anlatıyor, onlara uy. 1080x1920 dikey, 30 fps, yaklaşık [SÜRE] saniye. Tarz: [TARZ, ör. açık renkli uygulama arayüzü, gerçek harita, fotoğraflı kartlar, hareket bulanıklığıyla kayan geçişler]. Ekranın solunda çizimin temiz hali, sağında animasyon olsun. Önce sahne sahne ne yapacağını tablo olarak göster. Onaylarsam tek bir sahnenin örneğini render al, sonra tamamını cikti/ klasörüne MP4 olarak ver. Bitince karelere bakıp taşma ve üst üste binme var mı kontrol et.</code></div>
+      <div class="cmd"><small>CLAUDE CODE'A YAPIŞTIR</small><code>Attığım çizimleri sırayla birleştirip dikey bir animasyon videosu yap. Kırmızı notlar hareketleri anlatıyor, onlara uy. Önce planı göster, onaylayınca MP4 olarak ver.</code></div>
+      <div class="cmd"><small>İSTERSEN SONUNA EKLE · TARZ</small><code>Tarz: açık renkli, gerçek harita, kartlar kayarak gelsin.</code></div>
      </div>
-     <p class="need"><b>İpucu:</b> Sadece animasyon istiyorsan "solunda çizim" cümlesini sil. Harita ya da fotoğraf kullanacaksa açık lisanslı kaynak (OpenStreetMap, Wikimedia Commons) kullanmasını ve künyeyi yazmasını iste.</p>
+     <p class="need"><b>İpucu:</b> Videodaki gibi yan yana istiyorsan "Solda çizim, sağda animasyon olsun" diye ekle. Harita ya da fotoğraf kullanacaksa açık lisanslı kaynak (OpenStreetMap, Wikimedia Commons) kullanmasını ve künyeyi yazmasını iste.</p>
      <div class="tool-foot"><code>heygen-com/hyperframes</code><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
     </article>
     <article class="tool reveal">
