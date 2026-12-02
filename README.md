@@ -13,6 +13,7 @@ Anıl Yağız Öz'ün kişisel sitesi. Yazılım, yapay zeka ve tasarım üzerin
 - **İletişim.** E-posta, Instagram, LinkedIn ve GitHub bağlantıları.
 - **Bağlantılar sayfası.** [/links](https://aniloz.dev/links/) Linktree yerine kullanılan, site temasında link-in-bio sayfası.
 - **DM sayfaları.** `/dm/` altında Instagram DM otomasyonunun gönderdiği sayfalar; ilki [/dm/claude-video](https://aniloz.dev/dm/claude-video/) (5 araç + tek dokunuşla kopyalanan kurulum prompt'u). İkincisi [/dm/tarz](https://aniloz.dev/dm/tarz/) (kendi stil skill'ini kurma prompt'u). Üçüncüsü [/dm/depo](https://aniloz.dev/dm/depo/) (Claude limitini daha az harcayan 5 araç, kurulum komutları ve hepsini kurma prompt'u). Dördüncüsü [/dm/montaj](https://aniloz.dev/dm/montaj/) (Claude Code ile video kurgulamanın 5 adımı için hazır prompt'lar ve kurulum). Beşincisi [/dm/skill](https://aniloz.dev/dm/skill/) (Claude'a soru sordurup SKILL.md'yi kendisine yazdıran prompt; Claude Code ve claude.ai'de kullanımı). Altıncısı [/dm/taslak](https://aniloz.dev/dm/taslak/) (kağıda ya da iPad'e çizilen taslağı Claude Code ile animasyona çevirmenin 5 adımı, kurulum ve hazır prompt'lar).
+- **Video sayfaları.** `/video/` altında YouTube videolarının açıklamasındaki linkin gittiği sayfalar; ilki [/video/claude-md-sablon](https://aniloz.dev/video/claude-md-sablon/) ("Claude Code'u 12 Dakikada Öğren" videosu: kopyalanabilir CLAUDE.md şablonu, onu soru sorarak dolduran prompt, videodaki komutlar ve kurulum komutları).
 - **Özel 404 sayfası.** Yapay zeka sohbeti tarzında, "yanıtı yeniden oluştur" butonlu.
 - **Paylaşım önizlemesi.** Link WhatsApp, Instagram ya da LinkedIn'de kapak görseliyle görünür.
 - **Hafif.** Framework yok, build adımı yok. Tek HTML dosyası, WebP görseller, yerel fontlar.
@@ -22,6 +23,7 @@ Anıl Yağız Öz'ün kişisel sitesi. Yazılım, yapay zeka ve tasarım üzerin
 ```
 index.html     Ana sayfa (HTML, CSS ve JS tek dosyada)
 dm/            DM otomasyonundan gelenler için sayfalar
+video/         YouTube videolarının açıklamasından gelenler için sayfalar
 links/         Instagram biyografisi için bağlantılar sayfası
 404.html       Bulunamayan sayfalar için hata ekranı
 CNAME          Özel alan adı (aniloz.dev)
