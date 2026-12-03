@@ -88,6 +88,8 @@ h2{font-size:clamp(34px,4.4vw,52px);letter-spacing:-2px;line-height:1.05;margin:
 .accounts{border-left:1px solid var(--line);display:grid;grid-template-rows:repeat(3,1fr) auto}
 .acc{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:1px solid var(--line)}
 .acc span{font:13px Mono,monospace;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+.acc span em{display:block;font:700 15px Satoshi,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink);margin-top:5px}
+a.acc:hover em{color:var(--purple)}
 .acc b{font-size:30px;font-weight:900;letter-spacing:-1px}
 .acc.total{border-bottom:0;background:var(--ink);color:var(--bg)}.acc.total span{color:inherit;opacity:.7}
 
@@ -188,9 +190,9 @@ section.block{padding:58px 0}.head{display:block}.head>p{margin-top:16px}
    <div class="event"><span>DevFest İstanbul 2026</span><i>✳</i><span>19 December 2026</span><i>✳</i><span>Wyndham Grand Istanbul</span></div>
   </div>
   <div class="accounts" aria-label="Accounts I manage">
-   <div class="acc"><span>Instagram</span><b>5,271</b></div>
-   <div class="acc"><span>X (Twitter)</span><b>7,489</b></div>
-   <div class="acc"><span>LinkedIn</span><b>6,788</b></div>
+   <a class="acc" href="https://www.instagram.com/gdgistanbul/" target="_blank" rel="noopener noreferrer"><span>Instagram<em>@gdgistanbul ↗</em></span><b>5,271</b></a>
+   <a class="acc" href="https://x.com/gdgistanbul" target="_blank" rel="noopener noreferrer"><span>X (Twitter)<em>@gdgistanbul ↗</em></span><b>7,489</b></a>
+   <a class="acc" href="https://www.linkedin.com/company/gdg-istanbul/" target="_blank" rel="noopener noreferrer"><span>LinkedIn<em>GDG Istanbul ↗</em></span><b>6,788</b></a>
    <div class="acc total"><span>Total followers</span><b>19,548</b></div>
   </div>
  </div>
@@ -199,17 +201,13 @@ section.block{padding:58px 0}.head{display:block}.head>p{margin-top:16px}
  <div class="grid">
   <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-promo.mp4" aria-label="Play: DevFest İstanbul 2026 promo"><img src="media/gdg-promo.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">0:28</span></button></div><figcaption><b>DevFest İstanbul 2026 promo</b><span>Event announcement Reel</span></figcaption></figure>
   <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-seat.mp4" aria-label="Play: There is a seat for you too"><img src="media/gdg-seat.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">0:23</span></button></div><figcaption><b>There is a seat for you too</b><span>Ticket campaign Reel</span></figcaption></figure>
-  <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-easter-egg.mp4" aria-label="Play: Easter egg hunt"><img src="media/gdg-easter-egg.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">0:28</span></button></div><figcaption><b>Easter egg hunt</b><span>Hidden discount codes on the event site, for developers</span></figcaption></figure>
-  <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-1111.mp4" aria-label="Play: 11.11 last day"><img src="media/gdg-1111.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">0:12</span></button></div><figcaption><b>11.11 last day</b><span>Retro arcade countdown for the 11.11 sale</span></figcaption></figure>
- </div>
+  <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-easter-egg.mp4" aria-label="Play: Easter egg hunt"><img src="media/gdg-easter-egg.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">0:28</span></button></div><figcaption><b>Easter egg hunt</b><span>Hidden discount codes on the event site, for developers</span></figcaption></figure> </div>
 
  <h3 class="sub">Backstage Talks <small>Speaker interviews</small></h3>
  <div class="grid">
   <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-talk-alper.mp4" aria-label="Play: Backstage Talks with Alper Sarı"><img src="media/gdg-talk-alper.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">0:52</span></button></div><figcaption><b>Alper Sarı</b><span>Backstage Talks #1</span></figcaption></figure>
   <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-talk-abdel.mp4" aria-label="Play: Backstage Talks with Abdel Sghiouar"><img src="media/gdg-talk-abdel.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">0:56</span></button></div><figcaption><b>Abdel Sghiouar</b><span>Backstage Talks #2</span></figcaption></figure>
-  <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-talk-berat.mp4" aria-label="Play: Backstage Talks with Berat Göktuğ Özdemir"><img src="media/gdg-talk-berat.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">1:28</span></button></div><figcaption><b>Berat Göktuğ Özdemir</b><span>Backstage Talks #3</span></figcaption></figure>
-  <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-after-talk.mp4" aria-label="Play: After the talk story with Alper Sarı"><img src="media/gdg-after-talk.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">0:12</span></button></div><figcaption><b>After the talk</b><span>Follow-up story</span></figcaption></figure>
- </div>
+  <figure class="card"><div class="frame"><button class="play" data-src="media/gdg-talk-berat.mp4" aria-label="Play: Backstage Talks with Berat Göktuğ Özdemir"><img src="media/gdg-talk-berat.webp" alt="" loading="lazy"><span class="btn" aria-hidden="true">▶</span><span class="dur">1:28</span></button></div><figcaption><b>Berat Göktuğ Özdemir</b><span>Backstage Talks #3</span></figcaption></figure> </div>
 
  <h3 class="sub">Stories <small>Video</small></h3>
  <div class="grid">
