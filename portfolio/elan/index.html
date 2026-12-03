@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anıl Yağız Öz · Social Media & Content</title>
+<meta name="description" content="Portfolio of Anıl Yağız Öz: social media for GDG İstanbul and DevFest İstanbul 2026, and creator of @anilcodez.">
+<link rel="canonical" href="https://aniloz.dev/portfolio/">
+<meta property="og:type" content="profile"><meta property="og:site_name" content="anilcodez"><meta property="og:url" content="https://aniloz.dev/portfolio/elan/">
+<meta property="og:title" content="Anıl Yağız Öz · Social Media Manager & Content Creator"><meta property="og:description" content="GDG İstanbul & DevFest İstanbul 2026 social media. @anilcodez: 600+ followers in one week, 93K+ views.">
+<meta property="og:image" content="https://aniloz.dev/assets/portfolio-og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08050a">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#f4a6c4;--ink:#f6efe9;--muted:rgba(246,239,233,.58);--soft:rgba(246,239,233,.78);--line:rgba(246,239,233,.14);--bg:#08050a;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-offset:4px}
+
+/* silk backdrop + grain, as on ÉLAN */
+.silk{position:fixed;inset:-20%;z-index:-2;pointer-events:none;filter:blur(40px);opacity:.9;
+ background:radial-gradient(40% 30% at 20% 30%,rgba(120,52,78,.55),transparent 70%),radial-gradient(35% 28% at 80% 20%,rgba(78,38,70,.6),transparent 70%),radial-gradient(45% 35% at 60% 80%,rgba(110,46,70,.45),transparent 70%),radial-gradient(30% 25% at 30% 85%,rgba(60,28,50,.6),transparent 70%);
+ animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{0%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(3%,-2%,0) rotate(4deg)}100%{transform:translate3d(-3%,2%,0) rotate(-3deg)}}
+.vignette{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 90% at 50% 40%,transparent 40%,rgba(0,0,0,.65))}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:overlay;z-index:40;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:26px 44px;transition:background .5s,padding .5s}
+header.solid{background:rgba(8,5,10,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:16px 44px}
+.logo{font-family:var(--serif);font-size:24px;font-weight:500;letter-spacing:.34em;line-height:1}
+.logo small{display:block;margin-top:6px;font-family:var(--sans);font-size:9px;font-weight:400;letter-spacing:.45em;color:var(--muted)}
+nav.top{display:flex;gap:32px;align-items:center}
+nav.top a{color:var(--muted);font-size:11px;letter-spacing:.24em;text-transform:uppercase;transition:color .3s}
+nav.top a:hover{color:var(--ink)}
+nav.top a.cta{color:var(--ink);border:1px solid var(--line);border-radius:100px;padding:10px 18px;transition:border-color .3s}
+nav.top a.cta:hover{border-color:var(--accent)}
+.style-switch{display:inline-flex;border:1px solid var(--line);border-radius:100px;padding:3px;background:rgba(255,255,255,.03);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.style-switch a{padding:8px 14px;border-radius:100px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);transition:color .3s,background .3s}
+.style-switch a:hover{color:var(--ink)}
+.style-switch a[aria-current]{background:rgba(244,166,196,.16);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(244,166,196,.55)}
+
+.eyebrow{font-size:11px;font-weight:400;letter-spacing:.32em;text-transform:uppercase;color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 44px}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 60px;position:relative}
+.hero .name{font-family:var(--serif);font-weight:400;font-size:clamp(40px,7.4vw,104px);letter-spacing:.22em;line-height:1;margin-right:-.22em}
+.hero .sub{margin-top:18px;font-size:11px;letter-spacing:.45em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(26px,3vw,40px);line-height:1.25;color:var(--soft);max-width:760px;margin:44px auto 0}
+.hero h1 em{color:var(--accent)}
+.enter{margin-top:42px;display:inline-flex;align-items:center;gap:14px;padding:16px 30px;border:1px solid rgba(244,166,196,.55);border-radius:100px;font-size:11px;letter-spacing:.32em;text-transform:uppercase;transition:background .4s,border-color .4s}
+.enter:hover{background:rgba(244,166,196,.1);border-color:var(--accent)}
+.stats{margin-top:70px;display:grid;grid-template-columns:repeat(4,1fr);width:min(980px,100%);border-top:1px solid var(--line)}
+.stats div{padding:24px 10px 0;text-align:center}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(34px,4vw,54px);line-height:1}
+.stats b i{font-style:italic;color:var(--accent)}
+.stats span{display:block;margin-top:10px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);line-height:1.6}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center}
+.scroll-hint i{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 var(--accent)}100%{box-shadow:0 0 0 10px transparent}}
+
+/* section heads */
+section{padding:110px 0}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;border-bottom:1px solid var(--line);padding-bottom:26px}
+.shead h2{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(44px,5.6vw,80px);line-height:1;margin-top:14px}
+.shead p{max-width:380px;font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--soft)}
+
+/* the collection: showcase like ÉLAN's bottle carousel */
+.showcase{position:relative;height:min(78vh,720px);min-height:520px;user-select:none;touch-action:pan-y}
+.stage{position:absolute;inset:0 0 150px}
+.piece{position:absolute;left:50%;top:50%;height:100%;aspect-ratio:9/16;transform:translate(-50%,-50%);transition:transform .9s var(--ease),opacity .9s var(--ease),filter .9s var(--ease);border-radius:10px;overflow:hidden;background:#120b10;box-shadow:0 40px 80px rgba(0,0,0,.55)}
+.piece img,.piece video{width:100%;height:100%;object-fit:cover;display:block}
+.piece .play{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:opacity .5s}
+.piece.on .play{opacity:1}
+.piece .play span{width:72px;height:72px;border-radius:50%;border:1px solid rgba(246,239,233,.6);background:rgba(8,5,10,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;transition:transform .4s,border-color .4s}
+.piece .play span:before{content:'';border-left:14px solid var(--ink);border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.piece .play:hover span{transform:scale(1.08);border-color:var(--accent)}
+.reflect{position:absolute;left:50%;bottom:150px;width:340px;height:30px;transform:translateX(-50%);background:radial-gradient(50% 50% at 50% 50%,rgba(244,166,196,.22),transparent);filter:blur(10px)}
+.arrow{position:absolute;top:calc(50% - 75px);transform:translateY(-50%);width:58px;height:58px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.03);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;transition:border-color .3s,background .3s;z-index:5}
+.arrow:hover{border-color:var(--accent);background:rgba(255,255,255,.07)}
+.arrow.left{left:0}.arrow.right{right:0}
+.arrow svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.4}
+.caption{position:absolute;left:50%;bottom:0;transform:translateX(-50%);text-align:center;width:min(90%,680px)}
+.cap-family{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent)}
+.cap-name{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(34px,4.4vw,60px);line-height:1;margin:10px 0 10px}
+.cap-meta{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.cap-meta a{color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:2px;margin-left:8px}
+.dots{display:flex;gap:10px;justify-content:center;margin-top:20px}
+.dots button{width:26px;height:2px;background:var(--line);transition:background .4s,width .4s}
+.dots button.on{background:var(--accent);width:44px}
+.counter{position:absolute;left:0;bottom:6px;font-family:var(--serif);font-size:15px;letter-spacing:.2em;color:var(--muted)}
+.counter b{color:var(--ink);font-weight:500;font-size:22px}
+
+/* GDG: maison panel with tabs */
+.maison{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.maison h3{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(36px,3.6vw,56px);line-height:1.05;margin:12px 0 18px}
+.desc{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:24px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.meta span+span{padding-left:22px;border-left:1px solid var(--line)}
+.specs{display:grid;grid-template-columns:1fr 1fr;margin-top:30px}
+.specs div{padding:15px 0;border-bottom:1px solid var(--line)}
+.specs div:nth-child(odd){padding-right:16px}
+.specs dt{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.specs dd{font-family:var(--serif);font-size:28px;font-weight:300}
+.specs dd a{border-bottom:1px solid var(--line)}
+.specs dd a:hover{border-color:var(--accent)}
+.specs .total dd{color:var(--accent);font-style:italic}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:26px}
+.tabs button{text-align:left;padding:14px 12px 13px;border:1px solid var(--line);border-radius:4px;font-size:11px;letter-spacing:.06em;line-height:1.3;color:var(--muted);transition:border-color .35s,background .35s,color .35s}
+.tabs button em{display:block;font-style:normal;font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:4px;letter-spacing:0}
+.tabs button:hover{border-color:rgba(246,239,233,.35);color:var(--ink)}
+.tabs button.on{border-color:var(--accent);background:rgba(244,166,196,.12);color:var(--ink)}
+.tab-body{min-height:420px}
+.tab-body>.pane{display:none}
+.tab-body>.pane.on{display:block;animation:rise .6s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{position:relative;aspect-ratio:9/16;border-radius:6px;overflow:hidden;background:#120b10;border:1px solid var(--line)}
+.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tile .play{position:absolute;inset:0;display:block;width:100%}
+.tile .play:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(8,5,10,.85))}
+.tile .t{position:absolute;left:12px;right:12px;bottom:12px;z-index:1;text-align:left}
+.tile .t b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:20px;line-height:1.1}
+.tile .t small{display:block;margin-top:4px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.tile .ic{position:absolute;top:10px;right:10px;z-index:1;width:30px;height:30px;border-radius:50%;border:1px solid rgba(246,239,233,.5);display:grid;place-items:center;backdrop-filter:blur(6px)}
+.tile .ic:before{content:'';border-left:8px solid var(--ink);border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+
+/* swipe carousel (GTA) */
+.carousel{position:relative;aspect-ratio:9/16;max-width:340px;border-radius:6px;overflow:hidden;border:1px solid var(--line);background:#0e0910}
+.track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:start;scroll-snap-stop:always;-webkit-user-drag:none;user-select:none}
+.cnav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(8,5,10,.45);backdrop-filter:blur(8px);display:grid;place-items:center;font-size:20px;transition:opacity .3s}
+.cnav.prev{left:10px}.cnav.next{right:10px}.cnav:disabled{opacity:0;pointer-events:none}
+.ccount{position:absolute;top:12px;left:12px;font-family:var(--serif);font-size:14px;letter-spacing:.15em;color:var(--ink);background:rgba(8,5,10,.5);padding:3px 10px;border-radius:100px}
+.cdots{position:absolute;left:0;right:0;bottom:14px;display:flex;gap:6px;justify-content:center}
+.cdots i{width:14px;height:2px;background:rgba(246,239,233,.35);transition:background .3s,width .3s}
+.cdots i.on{background:var(--accent);width:26px}
+.gta{display:grid;grid-template-columns:340px 1fr;gap:30px;align-items:center}
+.gta p{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--soft);margin:12px 0 20px}
+.link{font-size:11px;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:4px;transition:border-color .3s}
+.link:hover{border-color:var(--accent)}
+
+/* anilcodez: notes */
+.signature{display:grid;grid-template-columns:360px 1fr;gap:60px;align-items:center}
+.signature .tile{aspect-ratio:9/16;border-radius:10px}
+.notes{list-style:none;display:grid;gap:16px;margin-top:28px}
+.notes li{display:grid;grid-template-columns:120px 1fr 80px;gap:16px;align-items:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.notes li i{height:2px;background:var(--line);position:relative;overflow:hidden}
+.notes li i:after{content:'';position:absolute;inset:0;width:0;background:var(--accent);transition:width 1.4s var(--ease)}
+.notes.in li i:after{width:var(--v)}
+.notes li b{font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:0;text-transform:none;color:var(--ink);text-align:right}
+.reels{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:70px}
+.reels .tile .t b{font-size:16px}
+
+/* long form */
+.films{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.film{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;border:1px solid var(--line);background:#120b10}
+.film img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s var(--ease)}
+.film:hover img{transform:scale(1.04)}
+.film .play{position:absolute;inset:0;width:100%}
+.film .play span{position:absolute;left:22px;bottom:22px;width:64px;height:64px;border-radius:50%;border:1px solid rgba(246,239,233,.6);background:rgba(8,5,10,.35);backdrop-filter:blur(8px);display:grid;place-items:center}
+.film .play span:before{content:'';border-left:13px solid var(--ink);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.film-cap{margin-top:16px;display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.film-cap b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:26px;line-height:1.15}
+.film-cap small{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+
+/* atelier */
+.atelier{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.atelier div{padding:30px 24px 10px 0}
+.atelier div+div{padding-left:24px;border-left:1px solid var(--line)}
+.atelier small{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--accent)}
+.atelier h4{font-family:var(--serif);font-weight:400;font-size:28px;margin:10px 0 10px}
+.atelier p{font-size:14px;line-height:1.7;color:var(--muted)}
+
+/* contact */
+.contact{text-align:center;padding:140px 0 120px}
+.contact h2{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(48px,7vw,104px);line-height:1;margin:16px 0 22px}
+.contact p{font-family:var(--serif);font-size:20px;color:var(--soft)}
+.buy{margin:40px auto 0;width:min(520px,100%);display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border-radius:4px;background:var(--ink);color:#120a0e;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;transition:background .4s}
+.buy:hover{background:var(--accent)}
+.buy span{font-family:var(--serif);font-size:21px;letter-spacing:.02em;text-transform:none}
+.socials{margin-top:30px;display:flex;justify-content:center;gap:30px}
+.socials a{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);transition:color .3s}
+.socials a:hover{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:26px 44px;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1000px){.maison,.signature{grid-template-columns:1fr;gap:40px}.reels{grid-template-columns:repeat(4,1fr)}.atelier{grid-template-columns:1fr 1fr}.atelier div:nth-child(3){border-left:0;padding-left:0}.signature .tile{max-width:360px}}
+@media(max-width:700px){header,header.solid{padding:18px 20px}nav.top>a{display:none}.style-switch a{padding:7px 11px}.logo{font-size:19px}.wrap{padding:0 20px}
+.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div{padding-bottom:22px}
+section{padding:80px 0}.shead{display:block}.shead p{margin-top:18px}
+.showcase{height:600px;min-height:0}.arrow{width:46px;height:46px}.counter{display:none}
+.tabs{grid-template-columns:1fr 1fr}.tiles{grid-template-columns:1fr 1fr}.gta{grid-template-columns:1fr}.carousel{margin:0 auto;width:100%}
+.reels{grid-template-columns:1fr 1fr}.films{grid-template-columns:1fr}.film-cap{display:block}.film-cap small{display:block;margin-top:6px}
+.notes li{grid-template-columns:90px 1fr 70px}.atelier{grid-template-columns:1fr}.atelier div,.atelier div+div{border-left:0;padding-left:0}
+footer{flex-direction:column;gap:10px;padding:24px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="silk" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+
+<header id="hdr"><a class="logo" href="#top">A Y Ö<small>Social · Content</small></a>
+<nav class="top" aria-label="Main"><a href="#collection">Collection</a><a href="#gdg">GDG İstanbul</a><a href="#anilcodez">@anilcodez</a><a href="#films">Films</a><div class="style-switch" role="group" aria-label="Portfolio style"><a href="/portfolio/?style=classic">Classic</a><a href="/portfolio/elan/" aria-current="page">Élan</a></div><a class="cta" href="#contact">Contact</a></nav></header>
+
+<main id="top">
+<div class="hero">
+ <div class="name">ANIL YAĞIZ ÖZ</div>
+ <div class="sub">Social media manager · Content creator</div>
+ <h1>I build accounts people <em>save, share</em> and come back to: for GDG İstanbul, DevFest İstanbul 2026 and my own channel.</h1>
+ <a class="enter" href="#collection">Enter the collection</a>
+ <div class="stats">
+  <div><b>19.5<i>K</i></b><span>followers managed<br>for GDG İstanbul</span></div>
+  <div><b>600<i>+</i></b><span>followers on @anilcodez<br>in one week</span></div>
+  <div><b>93<i>K+</i></b><span>total views<br>on @anilcodez</span></div>
+  <div><b>50.8<i>K</i></b><span>views on<br>my top Reel</span></div>
+ </div>
+ <div class="scroll-hint"><i></i>Scroll</div>
+</div>
+
+<section id="collection"><div class="wrap">
+ <div class="shead rv"><div><div class="eyebrow">The collection</div><h2>Signature pieces.</h2></div><p>Six works, one from every line I run. Turn the collection, tap the centre piece to play.</p></div>
+ <div class="showcase rv" id="showcase" aria-roledescription="carousel" aria-label="Signature pieces">
+  <div class="stage" id="stage"></div>
+  <div class="reflect" aria-hidden="true"></div>
+  <button class="arrow left" id="prevP" aria-label="Previous piece"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="arrow right" id="nextP" aria-label="Next piece"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="counter" aria-hidden="true"><b id="cnum">01</b> / <span id="ctot">06</span></div>
+  <div class="caption" aria-live="polite"><div class="cap-family" id="cfam"></div><div class="cap-name" id="cname"></div><div class="cap-meta" id="cmeta"></div><div class="dots" id="pdots"></div></div>
+ </div>
+</div></section>
+
+<section id="gdg"><div class="wrap">
+ <div class="shead rv"><div><div class="eyebrow">Client · GDG İstanbul</div><h2>DevFest İstanbul 2026.</h2></div><p>Social media manager and content producer for one of Türkiye's largest developer communities.</p></div>
+ <div class="maison">
+  <div class="rv">
+   <div class="eyebrow">The house</div>
+   <h3>Social media manager &amp; content producer</h3>
+   <p class="desc">I plan the calendar and make the Reels, stories, carousels and posts for GDG İstanbul's Instagram, X and LinkedIn, from ticket campaigns to speaker interviews.</p>
+   <div class="meta"><span>DevFest İstanbul 2026</span><span>19 December 2026</span><span>Wyndham Grand Istanbul</span></div>
+   <dl class="specs">
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/gdgistanbul/" target="_blank" rel="noopener noreferrer">5,271</a></dd></div>
+    <div><dt>X (Twitter)</dt><dd><a href="https://x.com/gdgistanbul" target="_blank" rel="noopener noreferrer">7,489</a></dd></div>
+    <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/company/gdg-istanbul/" target="_blank" rel="noopener noreferrer">6,788</a></dd></div>
+    <div class="total"><dt>Total followers</dt><dd>19,548</dd></div>
+   </dl>
+   <p class="meta" style="margin-top:16px"><span>@gdgistanbul on Instagram and X · GDG Istanbul on LinkedIn</span></p>
+  </div>
+  <div class="rv">
+   <div class="tabs" role="tablist" aria-label="GDG İstanbul work">
+    <button class="on" role="tab" aria-selected="true" data-tab="reels"><em>Reels</em>Campaigns</button>
+    <button role="tab" aria-selected="false" data-tab="talks"><em>Talks</em>Interviews</button>
+    <button role="tab" aria-selected="false" data-tab="gta"><em>Carousel</em>GTA style</button>
+    <button role="tab" aria-selected="false" data-tab="stills"><em>Stills</em>Covers &amp; stories</button>
+   </div>
+   <div class="tab-body">
+    <div class="pane on" data-pane="reels" role="tabpanel"><div class="tiles">
+     <div class="tile"><button class="play" data-src="../media/gdg-promo.mp4" aria-label="Play: DevFest İstanbul 2026 promo"><img src="../media/gdg-promo.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>The promo</b><small>Event announcement</small></span></button></div>
+     <div class="tile"><button class="play" data-src="../media/gdg-seat.mp4" aria-label="Play: There is a seat for you too"><img src="../media/gdg-seat.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>A seat for you</b><small>Ticket campaign</small></span></button></div>
+     <div class="tile"><button class="play" data-src="../media/gdg-easter-egg.mp4" aria-label="Play: Easter egg hunt"><img src="../media/gdg-easter-egg.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Easter egg hunt</b><small>Codes hidden on the site</small></span></button></div>
+    </div></div>
+    <div class="pane" data-pane="talks" role="tabpanel"><div class="tiles">
+     <div class="tile"><button class="play" data-src="../media/gdg-talk-alper.mp4" aria-label="Play: Backstage Talks with Alper Sarı"><img src="../media/gdg-talk-alper.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Alper Sarı</b><small>Backstage Talks · 01</small></span></button></div>
+     <div class="tile"><button class="play" data-src="../media/gdg-talk-abdel.mp4" aria-label="Play: Backstage Talks with Abdel Sghiouar"><img src="../media/gdg-talk-abdel.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Abdel Sghiouar</b><small>Backstage Talks · 02</small></span></button></div>
+     <div class="tile"><button class="play" data-src="../media/gdg-talk-berat.mp4" aria-label="Play: Backstage Talks with Berat Göktuğ Özdemir"><img src="../media/gdg-talk-berat.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Berat Göktuğ Özdemir</b><small>Backstage Talks · 03</small></span></button></div>
+     <div class="tile"><button class="play" data-src="../media/gdg-story-alper.mp4" aria-label="Play: story, Alper Sarı"><img src="../media/gdg-story-alper.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Story</b><small>Alper Sarı</small></span></button></div>
+     <div class="tile"><button class="play" data-src="../media/gdg-story-abdel.mp4" aria-label="Play: story, Abdel Sghiouar"><img src="../media/gdg-story-abdel.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Story</b><small>Abdel Sghiouar</small></span></button></div>
+     <div class="tile"><button class="play" data-src="../media/gdg-story-berat.mp4" aria-label="Play: story, Berat Göktuğ Özdemir"><img src="../media/gdg-story-berat.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Story</b><small>Berat Göktuğ Özdemir</small></span></button></div>
+    </div></div>
+    <div class="pane" data-pane="gta" role="tabpanel"><div class="gta">
+     <div class="carousel" aria-roledescription="carousel" aria-label="DevFest İstanbul, GTA-style carousel">
+      <div class="track" tabindex="0">
+       <img src="../media/gdg-gta-01.webp" alt="Slide 1 of 10: cover collage of DevFest speakers and attendees, GTA style">
+       <img src="../media/gdg-gta-02.webp" alt="Slide 2 of 10: a speaker on stage, GTA style" loading="lazy">
+       <img src="../media/gdg-gta-03.webp" alt="Slide 3 of 10: community group photo, GTA style" loading="lazy">
+       <img src="../media/gdg-gta-04.webp" alt="Slide 4 of 10: a speaker at the podium, GTA style" loading="lazy">
+       <img src="../media/gdg-gta-05.webp" alt="Slide 5 of 10: attendees networking, GTA style" loading="lazy">
+       <img src="../media/gdg-gta-06.webp" alt="Slide 6 of 10: an attendee on a laptop, GTA style" loading="lazy">
+       <img src="../media/gdg-gta-07.webp" alt="Slide 7 of 10: friends posing together, GTA style" loading="lazy">
+       <img src="../media/gdg-gta-08.webp" alt="Slide 8 of 10: a speaker with the skyline behind, GTA style" loading="lazy">
+       <img src="../media/gdg-gta-09.webp" alt="Slide 9 of 10: the main hall, GTA style" loading="lazy">
+       <img src="../media/gdg-gta-10.webp" alt="Slide 10 of 10: attendees by the sea-view windows, GTA style" loading="lazy">
+      </div>
+      <button class="cnav prev" aria-label="Previous slide" disabled>‹</button><button class="cnav next" aria-label="Next slide">›</button>
+      <span class="ccount" aria-hidden="true">1 / 10</span><div class="cdots" aria-hidden="true"></div>
+     </div>
+     <div><div class="eyebrow">Carousel · 10 slides</div><p>Real DevFest moments, redrawn as GTA-style illustrations with Codex image generation. I chose the photos, directed the style and built the story slide by slide.</p><a class="link" href="https://www.instagram.com/p/DgH3_d9jX5w/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></div>
+    </div></div>
+    <div class="pane" data-pane="stills" role="tabpanel"><div class="tiles">
+     <div class="tile"><img src="../media/gdg-cover-a.webp" alt="DevFest İstanbul cover: 13th edition" loading="lazy"><span class="t"><b>13th edition</b><small>Launch cover</small></span></div>
+     <div class="tile"><img src="../media/gdg-cover-c.webp" alt="DevFest İstanbul cover: One day. One big community." loading="lazy"><span class="t"><b>One big community</b><small>Ticket cover</small></span></div>
+     <div class="tile"><img src="../media/gdg-1111-story-a.webp" alt="11.11 story: last day" loading="lazy"><span class="t"><b>11.11 · Last day</b><small>Countdown story</small></span></div>
+     <div class="tile"><img src="../media/gdg-1111-story-b.webp" alt="11.11 story: 8 hours left" loading="lazy"><span class="t"><b>8 hours left</b><small>Countdown story</small></span></div>
+     <div class="tile"><img src="../media/gdg-1111-story-c.webp" alt="11.11 story: 2 hours left" loading="lazy"><span class="t"><b>2 hours left</b><small>Countdown story</small></span></div>
+    </div></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section id="anilcodez"><div class="wrap">
+ <div class="shead rv"><div><div class="eyebrow">My own house · @anilcodez</div><h2>Built from zero.</h2></div><p>Short Turkish videos that make AI tools easy. From an empty account to 600+ followers in one week.</p></div>
+ <div class="signature rv">
+  <div class="tile"><button class="play" data-src="../media/ac-5-tools.mp4" aria-label="Play: 5 tools that let Claude make videos"><img src="../media/ac-5-tools.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>5 tools that let Claude make videos</b><small>Top Reel</small></span></button></div>
+  <div>
+   <div class="eyebrow">Top Reel · the notes</div>
+   <h3 style="font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(36px,3.6vw,54px);line-height:1.05;margin:12px 0 14px">50,840 views.</h3>
+   <p class="desc">A practical tip with the hook in the first second, plus a comment-to-DM flow that sent the guide to everyone who asked.</p>
+   <ul class="notes" id="notes">
+    <li><span>Saves</span><i style="--v:100%"></i><b>3,760</b></li>
+    <li><span>Shares</span><i style="--v:31%"></i><b>1,154</b></li>
+    <li><span>Comments</span><i style="--v:23%"></i><b>874</b></li>
+    <li><span>Likes</span><i style="--v:15%"></i><b>565</b></li>
+    <li><span>New follows</span><i style="--v:7%"></i><b>240+</b></li>
+   </ul>
+   <p style="margin-top:26px"><a class="link" href="https://www.instagram.com/reel/DgAsi6MIptO/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></p>
+  </div>
+ </div>
+ <div class="reels rv">
+  <div class="tile"><button class="play" data-src="../media/ac-claude-edited.mp4" aria-label="Play: This video was edited by Claude"><img src="../media/ac-claude-edited.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Edited by Claude</b><small>Tool demo</small></span></button></div>
+  <div class="tile"><button class="play" data-src="../media/ac-sketch.mp4" aria-label="Play: From sketch to animation"><img src="../media/ac-sketch.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Sketch to motion</b><small>Process</small></span></button></div>
+  <div class="tile"><button class="play" data-src="../media/ac-repo.mp4" aria-label="Play: 5 tools that save your Claude limit"><img src="../media/ac-repo.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Save your limit</b><small>Practical tip</small></span></button></div>
+  <div class="tile"><button class="play" data-src="../media/ac-style-skill.mp4" aria-label="Play: Build your own style skill"><img src="../media/ac-style-skill.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Style skill</b><small>Practical tip</small></span></button></div>
+  <div class="tile"><button class="play" data-src="../media/ac-ask-first.mp4" aria-label="Play: Add this to ChatGPT"><img src="../media/ac-ask-first.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Ask me first</b><small>Prompt tip</small></span></button></div>
+  <div class="tile"><button class="play" data-src="../media/ac-anthropic.mp4" aria-label="Play: Anthropic is worth as much as Türkiye"><img src="../media/ac-anthropic.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>Anthropic vs Türkiye</b><small>News, illustrated</small></span></button></div>
+  <div class="tile"><button class="play" data-src="../media/ac-limit.mp4" aria-label="Play: Cut your Claude limit wait to 2 hours"><img src="../media/ac-limit.webp" alt="" loading="lazy"><span class="ic"></span><span class="t"><b>The first Reel</b><small>Limit hack</small></span></button></div>
+ </div>
+</div></section>
+
+<section id="films"><div class="wrap">
+ <div class="shead rv"><div><div class="eyebrow">Long-form · YouTube</div><h2>The films.</h2></div><p>Turkish tutorials I wrote, recorded and produced; the motion was built in code with Claude.</p></div>
+ <div class="films rv">
+  <div><div class="film"><button class="play" data-yt="tJjEKIS3F4k" aria-label="Play: Learn Claude Code in 12 minutes"><img src="../media/yt-tJjEKIS3F4k.webp" alt="YouTube thumbnail: Claude Code'u 12 dakikada öğren" loading="lazy"><span></span></button></div><div class="film-cap"><b>Learn Claude Code in 12 minutes</b><small>Latest · 2 Dec 2026 · 11:19</small></div></div>
+  <div><div class="film"><button class="play" data-yt="tt_iaKAYN_k" aria-label="Play: Making videos with Claude, no editing software"><img src="../media/yt-tt_iaKAYN_k.webp" alt="YouTube thumbnail: Claude ile video yapma, kurgu programı yok" loading="lazy"><span></span></button></div><div class="film-cap"><b>Making videos with Claude, no editing software</b><small>29 Nov 2026 · 11:18</small></div></div>
+ </div>
+</div></section>
+
+<section id="atelier"><div class="wrap">
+ <div class="shead rv"><div><div class="eyebrow">The atelier</div><h2>How I work.</h2></div><p>One person, the whole pipeline. AI tools for speed, taste for the final call.</p></div>
+ <div class="atelier rv">
+  <div><small>i.</small><h4>Strategy</h4><p>Content pillars, weekly calendars, hooks and series built around what people save and share.</p></div>
+  <div><small>ii.</small><h4>Video &amp; motion</h4><p>Scripting, voice-over, editing and code-based motion with Claude Code, Remotion and HyperFrames.</p></div>
+  <div><small>iii.</small><h4>Analytics</h4><p>Instagram Insights, YouTube Studio and Metricool. Every post is logged on day 1, 3 and 7.</p></div>
+  <div><small>iv.</small><h4>Community</h4><p>Comment-to-DM flows, a landing page for each campaign and fast replies that turn viewers into followers.</p></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <div class="eyebrow">Contact</div>
+ <h2>Let's work together.</h2>
+ <p>Open to social media and content roles.</p>
+ <a class="buy" href="mailto:anilcodez@gmail.com">Write to me <span>anilcodez@gmail.com</span></a>
+ <div class="socials"><a href="https://www.linkedin.com/in/anilyoz" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/anilcodez/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/@anilcodez" target="_blank" rel="noopener noreferrer">YouTube</a></div>
+</div></section>
+</main>
+<footer><span>© 2026 Anıl Yağız Öz</span><a href="/">aniloz.dev</a></footer>
+
+<script>
+// Pieces shown in the collection showcase (ÉLAN-style bottle carousel).
+const PIECES = [
+ { fam: 'Top Reel · @anilcodez', name: '5 tools for Claude videos', meta: '50,840 views · 3,760 saves', src: '../media/ac-5-tools.mp4', poster: '../media/ac-5-tools.webp', link: 'https://www.instagram.com/reel/DgAsi6MIptO/' },
+ { fam: 'Campaign · GDG İstanbul', name: 'The DevFest promo', meta: 'DevFest İstanbul 2026', src: '../media/gdg-promo.mp4', poster: '../media/gdg-promo.webp' },
+ { fam: 'Interview · GDG İstanbul', name: 'Backstage Talks', meta: 'with Abdel Sghiouar', src: '../media/gdg-talk-abdel.mp4', poster: '../media/gdg-talk-abdel.webp' },
+ { fam: 'Campaign · GDG İstanbul', name: 'The Easter egg hunt', meta: 'Discount codes hidden on the site', src: '../media/gdg-easter-egg.mp4', poster: '../media/gdg-easter-egg.webp' },
+ { fam: 'Tool demo · @anilcodez', name: 'Edited by Claude', meta: 'Reel', src: '../media/ac-claude-edited.mp4', poster: '../media/ac-claude-edited.webp', link: 'https://www.instagram.com/reel/DgP5hj2I2Dy/' },
+ { fam: 'Campaign · GDG İstanbul', name: 'A seat for you', meta: 'Ticket campaign', src: '../media/gdg-seat.mp4', poster: '../media/gdg-seat.webp' }
+];
+const stage = document.getElementById('stage'), dotsEl = document.getElementById('pdots');
+let cur = 0;
+PIECES.forEach((p, i) => {
+ const el = document.createElement('div');
+ el.className = 'piece';
+ el.innerHTML = '<img src="' + p.poster + '" alt=""' + (i > 2 ? ' loading="lazy"' : '') + '><button class="play" aria-label="Play: ' + p.name + '"><span></span></button>';
+ el.addEventListener('click', e => {
+  if (i !== cur) { go(i); return; }
+  const btn = el.querySelector('.play'); if (!btn) return;
+  const v = document.createElement('video');
+  v.src = p.src; v.poster = p.poster; v.controls = true; v.playsInline = true;
+  el.querySelector('img').replaceWith(v); btn.remove(); v.play().catch(() => {});
+ });
+ stage.appendChild(el);
+ const d = document.createElement('button'); d.setAttribute('aria-label', 'Show piece ' + (i + 1)); d.addEventListener('click', () => go(i)); dotsEl.appendChild(d);
+});
+document.getElementById('ctot').textContent = String(PIECES.length).padStart(2, '0');
+function layout() {
+ const n = PIECES.length, wide = innerWidth > 700;
+ [...stage.children].forEach((el, i) => {
+  let o = i - cur; if (o > n / 2) o -= n; if (o < -n / 2) o += n;
+  const a = Math.abs(o), x = o * (wide ? 78 : 62), s = a === 0 ? 1 : a === 1 ? .7 : .5;
+  el.style.transform = 'translate(-50%,-50%) translateX(' + x + '%) scale(' + s + ')';
+  el.style.opacity = a > 2 ? 0 : a === 2 ? .35 : a === 1 ? .7 : 1;
+  el.style.filter = a === 0 ? 'none' : 'blur(' + (a * 2) + 'px) brightness(.6)';
+  el.style.zIndex = 10 - a;
+  el.style.pointerEvents = a > 1 ? 'none' : 'auto';
+  el.classList.toggle('on', a === 0);
+  el.setAttribute('aria-hidden', a === 0 ? 'false' : 'true');
+ });
+ const p = PIECES[cur];
+ document.getElementById('cfam').textContent = p.fam;
+ document.getElementById('cname').textContent = p.name;
+ document.getElementById('cmeta').innerHTML = p.meta + (p.link ? '<a href="' + p.link + '" target="_blank" rel="noopener noreferrer">Instagram ↗</a>' : '');
+ document.getElementById('cnum').textContent = String(cur + 1).padStart(2, '0');
+ [...dotsEl.children].forEach((d, i) => d.classList.toggle('on', i === cur));
+}
+function go(i) {
+ // stop a playing piece before turning the collection
+ stage.querySelectorAll('video').forEach(v => v.pause());
+ cur = (i + PIECES.length) % PIECES.length; layout();
+}
+document.getElementById('prevP').addEventListener('click', () => go(cur - 1));
+document.getElementById('nextP').addEventListener('click', () => go(cur + 1));
+let sx = null;
+const sc = document.getElementById('showcase');
+sc.addEventListener('pointerdown', e => { if (!e.target.closest('video,.arrow,.dots')) sx = e.clientX; });
+sc.addEventListener('pointerup', e => { if (sx === null) return; const dx = e.clientX - sx; sx = null; if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1)); });
+document.addEventListener('keydown', e => {
+ const r = sc.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+ if (e.key === 'ArrowRight') go(cur + 1); if (e.key === 'ArrowLeft') go(cur - 1);
+});
+addEventListener('resize', layout);
+layout();
+
+// Tabs in the GDG panel.
+document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+ document.querySelectorAll('.tabs button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', String(x === b)); });
+ document.querySelectorAll('.tab-body .pane').forEach(p => { p.classList.toggle('on', p.dataset.pane === b.dataset.tab); p.querySelectorAll('video').forEach(v => v.pause()); });
+}));
+
+// Tiles and films load their video only on click.
+document.querySelectorAll('.tile .play, .film .play').forEach(btn => btn.addEventListener('click', () => {
+ const box = btn.parentElement;
+ if (btn.dataset.yt) {
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + btn.dataset.yt + '?autoplay=1&rel=0';
+  f.title = btn.getAttribute('aria-label').replace('Play: ', '');
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+  f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
+  btn.replaceWith(f); return;
+ }
+ const v = document.createElement('video');
+ v.src = btn.dataset.src; v.poster = btn.querySelector('img').src; v.controls = true; v.playsInline = true;
+ v.setAttribute('aria-label', btn.getAttribute('aria-label').replace('Play: ', ''));
+ btn.replaceWith(v); v.play().catch(() => {});
+}));
+document.addEventListener('play', e => { document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause(); }); }, true);
+
+// GTA swipe carousel: native touch scroll, arrows, keyboard and mouse drag.
+document.querySelectorAll('.carousel').forEach(c => {
+ const track = c.querySelector('.track'), n = track.children.length;
+ const prev = c.querySelector('.prev'), next = c.querySelector('.next'), count = c.querySelector('.ccount'), dots = c.querySelector('.cdots');
+ for (let k = 0; k < n; k++) dots.appendChild(document.createElement('i'));
+ const idx = () => Math.round(track.scrollLeft / track.clientWidth);
+ const to = k => track.scrollTo({ left: Math.max(0, Math.min(n - 1, k)) * track.clientWidth });
+ const upd = () => { const k = idx(); prev.disabled = k === 0; next.disabled = k === n - 1; count.textContent = (k + 1) + ' / ' + n; [...dots.children].forEach((d, j) => d.classList.toggle('on', j === k)); };
+ prev.addEventListener('click', () => to(idx() - 1)); next.addEventListener('click', () => to(idx() + 1));
+ track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); e.stopPropagation(); to(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); e.stopPropagation(); to(idx() - 1); } });
+ let drag = null;
+ track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button !== 0) return; drag = { x: e.clientX, s: track.scrollLeft }; track.style.scrollSnapType = 'none'; track.style.scrollBehavior = 'auto'; track.setPointerCapture(e.pointerId); });
+ track.addEventListener('pointermove', e => { if (drag) track.scrollLeft = drag.s - (e.clientX - drag.x); });
+ const end = e => { if (!drag) return; const dx = e.clientX - drag.x, from = Math.round(drag.s / track.clientWidth); drag = null; track.style.scrollSnapType = ''; track.style.scrollBehavior = ''; to(from + (dx < -40 ? 1 : dx > 40 ? -1 : 0)); };
+ track.addEventListener('pointerup', end); track.addEventListener('pointercancel', end);
+ track.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true }); upd();
+});
+
+// Header turns solid on scroll; sections and stat bars reveal as they enter.
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => hdr.classList.toggle('solid', scrollY > 40), { passive: true });
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll('.rv, #notes').forEach(el => io.observe(el));
+</script>
+</body></html>

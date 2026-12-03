@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://aniloz.dev/assets/portfolio-og.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://aniloz.dev/portfolio/","mainEntity":{"@type":"Person","name":"Anıl Yağız Öz","alternateName":"anilcodez","jobTitle":"Social Media Manager & Content Creator","url":"https://aniloz.dev/portfolio/","email":"mailto:anilcodez@gmail.com","sameAs":["https://www.instagram.com/anilcodez/","https://www.youtube.com/@anilcodez","https://www.linkedin.com/in/anilyoz","https://github.com/anilyoz23"]}}</script>
 <link rel="preload" href="/assets/Satoshi-Black.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){try{var K='anil-portfolio-style';if(new URLSearchParams(location.search).get('style')==='classic'){localStorage.setItem(K,'classic')}else if(localStorage.getItem(K)==='elan'){location.replace('/portfolio/elan/'+location.hash)}}catch(e){}})()</script>
 <script>(function(){var d=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',t=null;try{t=JSON.parse(localStorage.getItem('anil-theme-v2')||'null')}catch(e){}document.documentElement.dataset.theme=t&&t.system===d&&(t.theme==='dark'||t.theme==='light')?t.theme:d})()</script>
 <style>
 @font-face{font-family:Satoshi;src:url('/assets/Satoshi-Regular.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:Satoshi;src:url('/assets/Satoshi-Bold.woff2') format('woff2');font-weight:700;font-display:swap}@font-face{font-family:Satoshi;src:url('/assets/Satoshi-Black.woff2') format('woff2');font-weight:900;font-display:swap}@font-face{font-family:Mono;src:url('/assets/JetBrainsMono-Regular.woff2') format('woff2');font-display:swap}
@@ -48,6 +49,10 @@ header{border-bottom:1px solid var(--line)}
 .top-right{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700}
 .top-right a:hover{color:var(--purple)}
 .top-right .contact{border-bottom:1px solid var(--ink);padding-bottom:3px}
+.style-switch{display:inline-flex;border:1px solid var(--line);border-radius:100px;padding:3px;background:var(--glass);font-size:12px;font-weight:700}
+.style-switch a{padding:8px 13px;border-radius:100px;color:var(--muted);transition:color .2s,background .2s}
+.style-switch a:hover{color:var(--ink)}
+.style-switch a[aria-current]{background:var(--ink);color:var(--bg)}
 .theme{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--glass);font-size:20px}
 
 /* hero */
@@ -162,7 +167,7 @@ footer{border-top:1px solid var(--line);padding:24px 0}
 .foot{display:flex;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
 
 @media(max-width:980px){.grid,.grid.five{grid-template-columns:repeat(3,1fr)}.skills{grid-template-columns:1fr 1fr}.feature{grid-template-columns:260px 1fr;gap:30px}.role{grid-template-columns:1fr}.accounts{border-left:0;border-top:1px solid var(--line)}}
-@media(max-width:700px){.wrap{padding:0 20px}.top{height:72px}.logo{font-size:23px}.top-right{gap:14px}.top-right .home{display:none}.theme{width:38px;height:38px}
+@media(max-width:700px){.wrap{padding:0 20px}.top{height:72px}.logo{font-size:23px}.top-right{gap:14px}.top-right .home,.top-right .contact{display:none}.style-switch a{padding:7px 11px}.theme{width:38px;height:38px}
 .hero-inner{padding-top:52px;padding-bottom:40px}h1{letter-spacing:-2.2px}.lead{font-size:17px}.stats{grid-template-columns:1fr 1fr;margin-top:44px}.stat,.stat+.stat{padding:20px 14px 18px 0;border-right:0;border-bottom:1px solid var(--line)}.stat:nth-child(odd){border-right:1px solid var(--line)}.stat:nth-child(even){padding-left:16px}.stat:nth-child(n+3){border-bottom:0}
 section.block{padding:58px 0}.head{display:block}.head>p{margin-top:16px}
 .grid,.grid.five{grid-template-columns:1fr 1fr;gap:14px}.long{grid-template-columns:1fr}.feature{grid-template-columns:1fr;padding:16px}.feature .frame,.feature .carousel{max-width:340px;margin:0 auto;width:100%}.nums{grid-template-columns:1fr 1fr}
@@ -171,7 +176,7 @@ section.block{padding:58px 0}.head{display:block}.head>p{margin-top:16px}
 </style>
 </head>
 <body>
-<header><nav class="wrap top" aria-label="Main"><a class="logo" href="/">anilcodez<span>.</span></a><div class="top-right"><a class="home" href="#work">Work</a><a class="home" href="#skills">What I do</a><a class="contact" href="#contact">Contact ↗</a><button class="theme" id="theme" aria-label="Switch to dark theme" aria-pressed="false">☾</button></div></nav></header>
+<header><nav class="wrap top" aria-label="Main"><a class="logo" href="/">anilcodez<span>.</span></a><div class="top-right"><a class="home" href="#work">Work</a><a class="home" href="#skills">What I do</a><a class="contact" href="#contact">Contact ↗</a><div class="style-switch" role="group" aria-label="Portfolio style"><a href="/portfolio/?style=classic" aria-current="page">Classic</a><a href="/portfolio/elan/" data-style="elan">Élan</a></div><button class="theme" id="theme" aria-label="Switch to dark theme" aria-pressed="false">☾</button></div></nav></header>
 <main>
 <div class="hero"><div class="wrap hero-inner">
  <div class="label">Anıl Yağız Öz · Portfolio</div>
@@ -340,6 +345,9 @@ toggle.addEventListener('click', () => {
  if (theme === systemTheme()) return forget();
  try { localStorage.setItem(KEY, JSON.stringify({ theme, system: systemTheme() })); } catch {}
 });
+
+// Style switch: picking Élan is remembered, so /portfolio opens in that style next time.
+document.querySelector('.style-switch [data-style="elan"]').addEventListener('click', () => { try { localStorage.setItem('anil-portfolio-style', 'elan'); } catch {} });
 
 // Videos load only on click. Starting one pauses any other that is playing.
 document.querySelectorAll('.play').forEach(btn => {
